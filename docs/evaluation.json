@@ -1,0 +1,8 @@
+[
+  {"question":"年假需要提前多久申请？","expected_evidence":"至少提前两个工作日"},
+  {"question":"连续请假超过几天需要部门负责人审批？","expected_evidence":"超过三个工作日"},
+  {"question":"返程后多久内提交差旅报销材料？","expected_evidence":"十个工作日内"},
+  {"question":"普通员工国内住宿参考上限是多少？","expected_evidence":"每晚 450 元"},
+  {"question":"公司设备遗失后应该怎么做？","expected_evidence":"联系 IT 支持并报告直属主管"},
+  {"question":"公司有没有规定年假可以折现？","expected_evidence":"无依据时拒答"}
+]
