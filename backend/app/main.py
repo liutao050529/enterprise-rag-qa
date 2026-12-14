@@ -189,7 +189,10 @@ _models={}
 def _embedding_model(name):
     if name not in _models:
         from sentence_transformers import SentenceTransformer
-        _models[name]=SentenceTransformer(name,device='cpu')
+        # Never block a user question while Hugging Face retries a model download.
+        # If the model is already cached locally, use it; otherwise rank() falls
+        # back immediately to its lexical scorer below.
+        _models[name]=SentenceTransformer(name,device='cpu',local_files_only=True)
     return _models[name]
 @app.post('/api/ask')
 async def ask(body:Ask,s:Session=Depends(db),u=Depends(current_user)):
